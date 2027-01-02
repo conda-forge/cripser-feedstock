@@ -1,5 +1,5 @@
 context:
-  version: "0.1.1"
+  version: "0.2.0"
   # nanobind enables the stable ABI starting with CPython 3.12.
   abi3_min: ${{ "3.12" if match(python_min, "<3.12") else python_min }}
   build_abi3: ${{ is_abi3 and match(python, ">=" + abi3_min) }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/cripser/cripser-${{ version }}.tar.gz
-  sha256: 8e26174d0b5c93a56de91da78a5f66a230248427685f687fa4d05b5f31e1ed54
+  sha256: 6501eaae78e24dbb3ea69332c3f9a46d1e00d6693af0ef38124786fc2f7bc917
 
 build:
   number: 0
